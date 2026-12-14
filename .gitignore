@@ -1,0 +1,30 @@
+# Only the files the program needs are published: ignore everything, then allow them.
+# Built programs go on a GitHub Release, not in the repository.
+/*
+
+!/.gitignore
+!/.gitattributes
+!/README.md
+!/LICENSE
+!/requirements.txt
+!/THE CURIOSITY LAB_v1-0-W.py
+!/jj_about_coffee_ctk.py
+!/build_exe.bat
+!/splash_06.jpg
+!/moon.png
+!/images/
+!/sounds/
+!/schools/
+!/screenshots/
+
+!/DEV TOOLS/
+/DEV TOOLS/*
+!/DEV TOOLS/lab_test.py
+!/DEV TOOLS/open_all.py
+
+!/ARTWORK/
+/ARTWORK/*
+!/ARTWORK/Curiosity Lab Icon.ico
+!/ARTWORK/CuriostyLAB ICON.png
+
+__pycache__/
