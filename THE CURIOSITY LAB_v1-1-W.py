@@ -114,7 +114,7 @@ egg_drop_card.jpg (The Egg Drop's home card and its "What's going on?" Why card)
 crash_wall.png (the car that crumples against a wall in its "3 · Cars and helmets" tab),
 parachute_card.jpg (The Parachute's home card and its "The surprising answer" Why card), toothpick_card_2.jpg (The Toothpick Drop's home card), toothpick_pi.jpg (its "The surprising answer" Why card), slide_card.jpg (The Fastest Slide's home card and its "What's going on?" Why card), bounce_card.jpg (The Bouncing Ball's home card and its "Real balls" Why card),
 birthday_card.jpg (The Birthday Surprise's home card and its "What's going on?" Why card),
-doppler_card.jpg (The Doppler Effect's home card and its "What's going on?" Why card), tsunami_card.jpg (The Tsunami's home card and its "The surprising answer" Why card), boat_card.jpg (The Clay Boat's home card and its "What's going on?" Why card), quake_card.jpg (The Earthquake's home card and its "What's going on?" Why card), paper_card.jpg (Fold Paper to the Moon's home card and its "The surprising answer" Why card), lights_card_2.jpg (Coloured Lights' home card and its "Try it at home" Why card), volcano_card.jpg (The Fizzy Volcano's home card and its "Try it at home" Why card), cabbage_card.jpg (Cabbage Rainbow's home card), cabbage_why.jpg (its "Try it at home" Why card), yakhchal_card.jpg (The Desert Ice House's home card), yakhchal_why.jpg (its "The surprising answer" Why card), salty_ice_card.jpg (Salty Ice's home card), salty_ice_why.jpg (its "The surprising answer" Why card), sugar_card.jpg (Sugar Tower's home card), sugar_why.jpg (its "The surprising answer" Why card), rock_candy_why.jpg (its "Rock candy and grainy honey" Why card), glow_card.jpg (Glow Stick Race's home card), glow_why.jpg (its "The surprising answer" Why card), firework_card.jpg (Firework Colours' home card), firework_why.jpg (its "The surprising answer" Why card), starlight_card.jpg (Secrets in Starlight's home card), starlight_why.jpg (its "The surprising answer" Why card), rust_jar_why.jpg (The Rusty Jar's "What's going on?" Why card, retouched), astig_triple.png (Seeing Triple's "Seeing triple" Why card: a mock-up of real-world astigmatism, from DOCS), candle_jar_card.jpg (Candle Under a Jar's home card: a corrected copy, flame out and water lowered), candle_jar_why.jpg (its "Spot the mistake" Why card, left as painted), the glacier folder (Glaciers and the Ice Age's home card and six Why cards: glacier_card, glacier_snow, glacier_stakes, glacier_conveyor, iceage_walk, iceage_orbit 01 and ice_core; ice_glasses for its "Try it at home" card, added in v0-132), mirage_card.jpg (The Desert Mirage's home card: a corrected copy, the dry sand at the horizon removed), mirage_rays.jpg, mirage_palm.jpg and mirage_ship.jpg (its "The surprising answer", "Upside-down palm trees" and "Ships in the sky" Why cards), mirage_mistake.jpg (its "Spot the mistake" Why card, left as painted), the heart folder (The Warm Heart of the Earth's heart_layers.jpg on "What's going on?"; its home card and four Why cards are still to be painted: heart_card, heart_dynamo, heart_shield, heart_mars and heart_stripes; and two animated GIFs, played by why_movie: aurora.gif for its "Auroras" Why card, AI-made (the drawn Hobart sky if it's missing), and jupiter_aurora.gif for "Auroras on other worlds", made from ESA/Hubble's video heic1613a, credit NASA, ESA, J. Nichols), and
+doppler_card.jpg (The Doppler Effect's home card and its "What's going on?" Why card), tsunami_card.jpg (The Tsunami's home card and its "The surprising answer" Why card), boat_card.jpg (The Clay Boat's home card and its "What's going on?" Why card), quake_card.jpg (The Earthquake's home card and its "What's going on?" Why card), paper_card.jpg (Fold Paper to the Moon's home card and its "The surprising answer" Why card), lights_card_2.jpg (Coloured Lights' home card and its "Try it at home" Why card), volcano_card.jpg (The Fizzy Volcano's home card and its "Try it at home" Why card), cabbage_card.jpg (Cabbage Rainbow's home card), cabbage_why.jpg (its "Try it at home" Why card), yakhchal_card.jpg (The Desert Ice House's home card), yakhchal_why.jpg (its "The surprising answer" Why card), salty_ice_card.jpg (Salty Ice's home card), salty_ice_why.jpg (its "The surprising answer" Why card), sugar_card.jpg (Sugar Tower's home card), sugar_why.jpg (its "The surprising answer" Why card), rock_candy_why.jpg (its "Rock candy and grainy honey" Why card), glow_card.jpg (Glow Stick Race's home card), glow_why.jpg (its "The surprising answer" Why card), firework_card.jpg (Firework Colours' home card), firework_why.jpg (its "The surprising answer" Why card), starlight_card.jpg (Secrets in Starlight's home card), starlight_why.jpg (its "The surprising answer" Why card), rust_jar_why.jpg (The Rusty Jar's "What's going on?" Why card, retouched), astig_triple.png (Seeing Triple's "Seeing triple" Why card: a mock-up of real-world astigmatism, from DOCS), candle_jar_card.jpg (Candle Under a Jar's home card: a corrected copy, flame out and water lowered), candle_jar_why.jpg (its "Spot the mistake" Why card, left as painted), the glacier folder (Glaciers and the Ice Age's home card and six Why cards: glacier_card, glacier_snow, glacier_stakes, glacier_conveyor, iceage_walk, iceage_orbit 01 and ice_core; ice_glasses for its "Try it at home" card, added in v0-132), mirage_card.jpg (The Desert Mirage's home card: a corrected copy, the dry sand at the horizon removed), mirage_rays.jpg, mirage_palm.jpg and mirage_ship.jpg (its "The surprising answer", "Upside-down palm trees" and "Ships in the sky" Why cards), mirage_mistake.jpg (its "Spot the mistake" Why card, left as painted), the heart folder (The Warm Heart of the Earth's heart_layers.jpg on "What's going on?"; its home card and four Why cards are still to be painted: heart_card, heart_dynamo, heart_shield, heart_mars and heart_stripes; and two animated GIFs, played by why_movie: aurora.gif for its "Auroras" Why card, AI-made (the drawn Hobart sky if it's missing), lightning.gif, breaking_wave.gif, living_lights.gif, first_flight.gif and floating_astronauts.gif (AI-made, on Why cards) are in images; and jupiter_aurora.gif for "Auroras on other worlds", made from ESA/Hubble's video heic1613a, credit NASA, ESA, J. Nichols), and
 lifeguard.png for The Lifeguard's Dash, pizza.png for The Pizza Question, sheep_tile_1024.png (a seamless flock that fills
 The Sheep Pen's pens), three_sheep.png (its home card), storm_01.jpg and
 storm_04.jpg (Lightning and Thunder's home card and its "What makes lightning?" card), hot_choc.png
@@ -183,7 +183,7 @@ from matplotlib.figure import Figure  # noqa: E402
 from matplotlib.ticker import FuncFormatter  # noqa: E402
 
 APP_NAME = "The Curiosity Lab"
-APP_VERSION = "1.0.W"
+APP_VERSION = "1.1.W"
 ICON_FILE = os.path.join("ARTWORK", "Curiosity Lab Icon.ico")
 ICON_ART = os.path.join("ARTWORK", "CuriostyLAB ICON.png")   # the same atom, for the About window
 SPLASH_FILE = "splash_06.jpg"
@@ -6547,7 +6547,10 @@ class StormExperiment(ExperimentPage):
             ("The surprising answer",
              "Every 3 seconds of waiting means about 1 kilometre. Six seconds means about 2 km: further than "
              "most people guess, but much closer than 20 km. You can only hear thunder up to about 15 to 20 km "
-             "away.", "plain"),
+             "away.", "plain",
+             why_movie("lightning.gif", "Flash first, bang later.",
+                       "An AI-made animation, not a real film. A real flash is over in less than a second. Start "
+                       "counting when you see it, and stop when you hear the thunder."), 250),
             ("Stay safe",
              "If you can hear thunder at all, you are close enough for lightning to reach you. Go inside a "
              "building or a car, and wait 30 minutes after the last thunder before you go out again.", "plain"),
@@ -11298,7 +11301,10 @@ class BalloonExperiment(ExperimentPage):
             ("The first flight",
              "In 1783 in France, the Montgolfier brothers sent up a sheep, a duck and a rooster in a hot air "
              "balloon. They all landed safely! A few weeks later two people made the first ever human flight.",
-             "plain"),
+             "plain",
+             why_movie("first_flight.gif", "Paris, 1783.",
+                       "An AI-made artist's idea, not a film. The real balloon carried its two fliers on a round "
+                       "walkway around the opening, not in a basket hanging below."), 250),
             ("The maths (for the curious)",
              "density of air = pressure ÷ (287 × temperature in kelvin)\n"
              "15 °C:  1.225 kg/m³      100 °C:  0.946 kg/m³\n"
@@ -12995,7 +13001,10 @@ class SurfExperiment(ExperimentPage):
             ("Tripping over",
              "Waves go faster in deeper water. The top of the wave is in deeper water than the bottom of it, so "
              "the top runs ahead. The front gets steeper and steeper until the top overtakes the bottom and the "
-             "wave trips over: it breaks.", "plain"),
+             "wave trips over: it breaks.", "plain",
+             why_movie("breaking_wave.gif", "Steeper, then over.",
+                       "An AI-made animation, not a real film. Watch the front of the wave get steeper until the top "
+                       "tumbles over into foam."), 250),
             ("The surprising answer",
              "A wave breaks when the water is only a bit deeper than the wave is tall: about 1.3 times as deep. "
              "A 1 m wave grows a little as it comes in, and breaks in water about 1.6 m deep. Big waves break "
@@ -13321,7 +13330,10 @@ class CannonExperiment(ExperimentPage):
             ("Astronauts are falling",
              "Astronauts float in the space station not because there's no gravity up there (there's almost "
              "as much as on the ground!) but because they and the station are falling round the Earth "
-             "together, for ever.", "plain"),
+             "together, for ever.", "plain",
+             why_movie("floating_astronauts.gif", "Falling together.",
+                       "An AI-made animation, not a real film. The astronauts, the apple, the pencil and the blob of "
+                       "water are all falling round the Earth together, so nothing drops to the floor."), 250),
             ("Even faster",
              "At about 11 km every second the ball escapes and never comes back. Rockets going to the Moon "
              "and Mars have to go about that fast.", "plain"),
@@ -18993,7 +19005,10 @@ class GlowStickExperiment(ExperimentPage):
             ("Living lights",
              "Some living things make light with chemistry too. That's called bioluminescence. Fireflies "
              "flash to find each other, some tiny sea plankton make waves sparkle blue at night, and deep-sea "
-             "anglerfish dangle a glowing lure to catch their dinner.", "plain"),
+             "anglerfish dangle a glowing lure to catch their dinner.", "plain",
+             why_movie("living_lights.gif", "Two kinds of living light.",
+                       "An AI-made scene: blue plankton in the waves and fireflies in the grass. Real ones are "
+                       "usually much fainter, and you would be lucky to see both at once."), 250),
             ("The maths (for the curious)",
              "how fast it reacts = 2 ^ ((temperature − 20) ÷ 10)      (1 at 20 °C)\n"
              "   −18 °C  0.07     0 °C  0.25     20 °C  1     40 °C  4     60 °C  16\n\n"
@@ -24145,9 +24160,9 @@ class WarmHeartExperiment(ExperimentPage):
              "spark and lit up skies close to the tropics. In May 2024 a storm lit up skies across southern "
              "Australia, and even Queensland caught a red glow.", "plain",
              why_movie("heart/aurora.gif", "Curtains of light.",
-                       "An AI-made animation, not a real film. Real auroras glow green from oxygen about 100 to "
-                       "150 km up, red from oxygen higher still, and pink or purple from nitrogen. To your eyes "
-                       "they usually look fainter than this.",
+                       "Speeded up, and made by AI: not a real film. Real auroras don't look quite like this. They "
+                       "usually drift slowly, changing over minutes, though a strong storm can set them rippling "
+                       "within seconds. To your eyes they look much fainter, too.",
                        why_beside(draw_aurora_hobart, "Green below, red above.",
                                   "A strong storm (Kp 7) seen from Hobart, looking south.", room=520)), 250),
             ("Mars lost its shield",

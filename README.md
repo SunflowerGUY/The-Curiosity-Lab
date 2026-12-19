@@ -36,7 +36,7 @@ You need Python 3 with these packages (Windows):
 
 ```
 py -m pip install -r requirements.txt
-py "THE CURIOSITY LAB_v1-0-W.py"
+py "THE CURIOSITY LAB_v1-1-W.py"
 ```
 
 To build the EXE yourself: `py -m pip install pyinstaller`, then run `build_exe.bat`.
