@@ -1,6 +1,8 @@
 # The Curiosity Lab
 
-Science experiments for curious minds: **guess first, then change things and watch what happens!** 63 hands-on experiments in maths, physics, chemistry, and Earth and space, for curious 10 to 12 year olds and anyone older.
+![The Curiosity Lab splash screen](screenshots/splash.jpg)
+
+Science experiments for curious minds: **guess first, then change things and watch what happens!** 64 hands-on experiments in maths, physics, chemistry, and Earth and space, for curious 10 to 12 year olds and anyone older.
 
 ![The home page of The Curiosity Lab, showing nine experiment cards](screenshots/home.png)
 
