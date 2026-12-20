@@ -5,7 +5,7 @@ rem For a new version, change VER below.
 rem Add /schools for the schools edition (no coffee support); /nopause to not wait at the end.
 setlocal
 cd /d "%~dp0"
-set VER=1-1-W
+set VER=1-2-W
 set NAME=THE CURIOSITY LAB_v%VER%
 set OUT=%NAME%
 set STD=JJ-The-Curiosity-Lab
